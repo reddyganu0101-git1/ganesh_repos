@@ -1,2 +1,1 @@
 
-Personal access token: If we want to go through this way, we have to provide our GitHub account username or email under “Git provider username or email” and token under “Token”. Token, which is comes from our GitHub account. For that, Login your GitHub account. Go to user profile and select “settings” and click on “Developer settings” and then click on “Tokens (classic)” under Personal access tokens
